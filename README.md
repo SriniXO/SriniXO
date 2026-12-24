@@ -33,7 +33,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/SriniXO/Photo-to-3D-Scene-Twin"><img src="./assets/twin.jpg" width="100%" alt="Fitted 3D boxes drawn over a photo of a basement"/></a>
+<a href="https://github.com/SriniXO/Photo-to-3D-Scene-Twin"><img src="./assets/sheddy-home.jpg" width="100%" alt="Room Twin Simulator showing a home office rebuilt in 3D from one photo"/></a>
 
 **[🧊 Photo to 3D Scene Twin](https://github.com/SriniXO/Photo-to-3D-Scene-Twin)**<br>
 Turns **one photo** of a room into a 3D room with real-world scale, on a 6 GB graphics card. [See the rooms](https://srinixo.github.io/Photo-to-3D-Scene-Twin/)
@@ -69,12 +69,12 @@ Splits a batting stroke into phases, scores **8 biomechanical metrics** and sugg
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/SriniXO/MedVision-AI"><img src="./assets/medvision.svg" width="100%" alt="MedVision AI flow"/></a>
+<a href="https://github.com/SriniXO/FinGPT"><img src="./assets/fingpt.svg" width="100%" alt="FinGPT flow"/></a>
 
-**[🩺 MedVision AI](https://github.com/SriniXO/MedVision-AI)**<br>
-Prototype workstation for chest X-rays, brain MRIs, skin lesions and retinal scans, with **Grad-CAM heatmaps** you can blend over the scan. Runs on demo weights for now.
+**[💹 FinGPT](https://github.com/SriniXO/FinGPT)**<br>
+Upload 10-Ks, transcripts or CSVs and ask questions, with **numbered citations** back to the source. Includes demo risk and fraud labs.
 
-`PyTorch` `OpenCV` `FastAPI` `React`
+`FAISS` `Groq` `XGBoost` `React`
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/SriniXO/DataForge-AI"><img src="./assets/dataforge.svg" width="100%" alt="DataForge pipeline"/></a>
@@ -91,7 +91,6 @@ Data platform that ingests, checks and indexes files, then answers questions abo
 <summary><b>More projects</b></summary>
 <br>
 
-- **[FinGPT](https://github.com/SriniXO/FinGPT).** Questions and answers over financial documents, with numbered citations and demo risk and fraud labs.
 - **[Stressdetector](https://github.com/SriniXO/Stressdetector).** Real-time cognitive load detection from a webcam with OpenCV.
 - **[MedOps](https://github.com/SriniXO/MedOps).** Operations platform for managing medical workflows and records.
 - **[TripGuard-AI](https://github.com/SriniXO/TripGuard-AI).** Travel-safety companion that flags risks and plans safer trips.
