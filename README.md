@@ -3,6 +3,8 @@
   <img src="./assets/banner-light.svg" width="100%" alt="Srinivasan Narasimhan, AI/ML engineer and backend developer">
 </picture>
 
+<br>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Computer_Vision-0A66C2?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision"/>
   <img src="https://img.shields.io/badge/Medical_Imaging-E11D48?style=for-the-badge&logo=googlehealth&logoColor=white" alt="Medical Imaging"/>
