@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:38BDF8&height=220&section=header&text=Srinivasan%20Narasimhan&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Backend%20Developer%20%C2%B7%20SRM%20IST&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Srinivasan Narasimhan, AI/ML engineer and backend developer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:38BDF8&height=220&section=header&text=Srinivasan%20Narasimhan&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Backend%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Srinivasan Narasimhan, AI/ML engineer and backend developer"/>
 </p>
 
 <p align="center">
