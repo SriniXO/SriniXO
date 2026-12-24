@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" width="100%" alt="Srinivasan Narasimhan, AI products developer, computer vision">
+  <img src="./assets/banner-light.svg" width="100%" alt="Srinivasan Narasimhan, AI Product Developer and Computer Vision">
 </picture>
 </p>
 
