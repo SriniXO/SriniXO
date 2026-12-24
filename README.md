@@ -1,67 +1,167 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" width="100%" alt="Srinivasan N, AI/ML engineer and backend developer">
-</picture>
-
 <p align="center">
-  <a href="https://srinixo.github.io/PortFolio-1/"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/srini1185v/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:srini6133srini@gmail.com"><b>Email</b></a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:38BDF8&height=220&section=header&text=Srinivasan%20N&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Backend%20Developer%20%C2%B7%20SRM%20IST&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Srinivasan N, AI/ML engineer and backend developer"/>
 </p>
 
-I'm a B.Tech Computer Science student at **SRM Institute of Science and Technology**, class of 2027. I build machine learning systems end to end: the model, the API behind it and the interface people use.
+<p align="center">
+  <img src="https://img.shields.io/badge/Computer_Vision-0A66C2?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision"/>
+  <img src="https://img.shields.io/badge/Medical_Imaging-E11D48?style=for-the-badge&logo=googlehealth&logoColor=white" alt="Medical Imaging"/>
+  <img src="https://img.shields.io/badge/RAG_%26_Agents-6C47FF?style=for-the-badge&logo=langchain&logoColor=white" alt="RAG & Agents"/>
+  <img src="https://img.shields.io/badge/Deep_Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="Deep Learning"/>
+  <img src="https://img.shields.io/badge/Full--Stack-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="Full-Stack"/>
+</p>
 
-- **Building:** multi-disease medical image diagnosis with CNNs, ViTs and U-Net
-- **Learning:** real-time computer vision, RAG pipelines, large-scale data engineering
-- **Open to:** collaboration on AI/ML and full-stack projects
+<p align="center">
+  <a href="https://srinixo.github.io/PortFolio-1/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/srini1185v/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
+  <a href="mailto:srini6133srini@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email"/></a>
+  <a href="https://github.com/SriniXO?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories"/></a>
+</p>
 
-## Selected work
+<p align="center">
+  <img src="https://img.shields.io/badge/Open_to-Collaboration_on_AI%2FML_and_full--stack-2EA44F?style=for-the-badge&labelColor=1A7F37" alt="Open to: Collaboration on AI/ML and full-stack"/>
+</p>
+
+## 👋 About me
+
+- 🎓 B.Tech Computer Science at **SRM Institute of Science and Technology**, class of 2027
+- 🔭 Working on multi-disease medical image diagnosis with CNNs, ViTs and U-Net
+- 📚 Learning real-time computer vision, RAG pipelines and large-scale data engineering
+- 💬 Ask me about PyTorch, computer vision, LangChain and full-stack development
+
+## 🧪 Selected projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/SriniXO/MedVision-AI">MedVision AI</a></h3>
-      <p>Classifies chest X-rays, brain MRIs, skin lesions and retinal scans, with Grad-CAM heatmaps that show what the model looked at.</p>
-      <p><sub>PyTorch · OpenCV · FastAPI · React</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/SriniXO/Zecho">Zecho</a></h3>
-      <p>Answers questions over SEC filings and cites the exact page for every claim. Hybrid retrieval, reranking and a numeric self-check.</p>
-      <p><sub>LangGraph · Qdrant · bge-m3 · Python</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/SriniXO/Photo-to-3D-Scene-Twin">Photo to 3D Scene Twin</a></h3>
-      <p>Turns one photo of a room into a 3D room you can look around in, with real-world scale. <a href="https://srinixo.github.io/Photo-to-3D-Scene-Twin/">See the rooms</a></p>
-      <p><sub>Depth Anything 3 · SAM 3 · SAM 3D Objects</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/SriniXO/DataForge-AI">DataForge AI</a></h3>
-      <p>Ingests, checks and indexes structured and unstructured data, then answers questions about it with cited sources.</p>
-      <p><sub>FastAPI · Milvus · Airflow · Kafka · Spark</sub></p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/SriniXO/Photo-to-3D-Scene-Twin"><img src="./assets/twin.jpg" width="100%" alt="Fitted 3D boxes drawn over a photo of a basement"/></a>
+
+**[🧊 Photo to 3D Scene Twin](https://github.com/SriniXO/Photo-to-3D-Scene-Twin)**<br>
+Turns **one photo** of a room into a 3D room with real-world scale, on a 6 GB graphics card. [See the rooms](https://srinixo.github.io/Photo-to-3D-Scene-Twin/)
+
+`Depth Anything 3` `SAM 3` `SAM 3D Objects`
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/SriniXO/Parallel-Ensemble-GPU"><img src="./assets/ensemble.svg" width="100%" alt="Ensemble speed-up chart"/></a>
+
+**[⚡ Parallel Ensemble Inference](https://github.com/SriniXO/Parallel-Ensemble-GPU)**<br>
+BERT, RoBERTa and ELECTRA voting together on AG News: **93.6% accuracy** and **26.4× faster** than the CPU ensemble, on an RTX 3050 laptop GPU.
+
+`PyTorch` `CUDA streams` `Transformers`
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/SriniXO/Zecho"><img src="./assets/zecho.svg" width="100%" alt="Zecho retrieval flow"/></a>
+
+**[📑 Zecho](https://github.com/SriniXO/Zecho)**<br>
+Question answering over SEC filings that **cites the exact page** for every claim, does its arithmetic in Python and declines when the evidence is missing.
+
+`LangGraph` `Qdrant` `bge-m3` `FastAPI`
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/SriniXO/Cricket-Analysis"><img src="./assets/cricket.svg" width="100%" alt="Phases of a cricket stroke"/></a>
+
+**[🏏 Cricket Vision AI](https://github.com/SriniXO/Cricket-Analysis)**<br>
+Splits a batting stroke into phases, scores **8 biomechanical metrics** and suggests drills for the flaws it finds.
+
+`MediaPipe` `YOLOv8` `ONNX` `React`
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/SriniXO/MedVision-AI"><img src="./assets/medvision.svg" width="100%" alt="MedVision AI flow"/></a>
+
+**[🩺 MedVision AI](https://github.com/SriniXO/MedVision-AI)**<br>
+Prototype workstation for chest X-rays, brain MRIs, skin lesions and retinal scans, with **Grad-CAM heatmaps** you can blend over the scan. Runs on demo weights for now.
+
+`PyTorch` `OpenCV` `FastAPI` `React`
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/SriniXO/DataForge-AI"><img src="./assets/dataforge.svg" width="100%" alt="DataForge pipeline"/></a>
+
+**[🏗️ DataForge AI](https://github.com/SriniXO/DataForge-AI)**<br>
+Data platform that ingests, checks and indexes files, then answers questions about them with **scored sources**.
+
+`Milvus` `Airflow` `Kafka` `Spark`
+</td>
+</tr>
 </table>
 
-<p align="right"><a href="https://github.com/SriniXO?tab=repositories">All repositories →</a></p>
+<details>
+<summary><b>More projects</b></summary>
+<br>
 
-## Toolkit
+- **[FinGPT](https://github.com/SriniXO/FinGPT).** Questions and answers over financial documents, with numbered citations and demo risk and fraud labs.
+- **[Stressdetector](https://github.com/SriniXO/Stressdetector).** Real-time cognitive load detection from a webcam with OpenCV.
+- **[MedOps](https://github.com/SriniXO/MedOps).** Operations platform for managing medical workflows and records.
+- **[TripGuard-AI](https://github.com/SriniXO/TripGuard-AI).** Travel-safety companion that flags risks and plans safer trips.
+- **[All repositories →](https://github.com/SriniXO?tab=repositories)**
 
-**AI and vision**
+</details>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark"><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=light" height="40" alt="PyTorch, TensorFlow, OpenCV, scikit-learn"></picture>
+## 🛠️ Technical skills
 
-<sub>Also Hugging Face, LangChain, Pandas, NumPy</sub>
+<p>
+  <b>👁️ AI &amp; computer vision</b><br>
+  <img src="https://img.shields.io/badge/PyTorch-0A66C2?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/TensorFlow-0A66C2?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/OpenCV-0A66C2?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/scikit--learn-0A66C2?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-0A66C2?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/YOLO-0A66C2?style=flat-square" alt="YOLO"/>
+  <img src="https://img.shields.io/badge/MediaPipe-0A66C2?style=flat-square&logo=mediapipe&logoColor=white" alt="MediaPipe"/>
+  <img src="https://img.shields.io/badge/ONNX-0A66C2?style=flat-square&logo=onnx&logoColor=white" alt="ONNX"/>
+  <img src="https://img.shields.io/badge/Grad--CAM-0A66C2?style=flat-square" alt="Grad-CAM"/>
+</p>
 
-**Languages and backend**
+<p>
+  <b>🤖 RAG &amp; agents</b><br>
+  <img src="https://img.shields.io/badge/LangChain-6C47FF?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-6C47FF?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/Qdrant-6C47FF?style=flat-square" alt="Qdrant"/>
+  <img src="https://img.shields.io/badge/FAISS-6C47FF?style=flat-square" alt="FAISS"/>
+  <img src="https://img.shields.io/badge/Milvus-6C47FF?style=flat-square" alt="Milvus"/>
+  <img src="https://img.shields.io/badge/Groq-6C47FF?style=flat-square" alt="Groq"/>
+</p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,js,java,cpp,c,fastapi,flask,nodejs,react,dotnet,mongodb,mysql&theme=dark"><img src="https://skillicons.dev/icons?i=py,js,java,cpp,c,fastapi,flask,nodejs,react,dotnet,mongodb,mysql&theme=light" height="40" alt="Python, JavaScript, Java, C++, C, FastAPI, Flask, Node.js, React, .NET, MongoDB, MySQL"></picture>
+<p>
+  <b>🌐 Backend &amp; web</b><br>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Flask-009688?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+  <img src="https://img.shields.io/badge/Node.js-009688?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/React-009688?style=flat-square&logo=react&logoColor=white" alt="React"/>
+  <img src="https://img.shields.io/badge/.NET-009688?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"/>
+  <img src="https://img.shields.io/badge/MongoDB-009688?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/MySQL-009688?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/SQL_Server-009688?style=flat-square" alt="SQL Server"/>
+</p>
 
-<sub>Also SQL Server</sub>
+<p>
+  <b>🚢 Data &amp; infra</b><br>
+  <img src="https://img.shields.io/badge/Spark-C2410C?style=flat-square&logo=apachespark&logoColor=white" alt="Spark"/>
+  <img src="https://img.shields.io/badge/Kafka-C2410C?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"/>
+  <img src="https://img.shields.io/badge/Airflow-C2410C?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow"/>
+  <img src="https://img.shields.io/badge/AWS-C2410C?style=flat-square" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Docker-C2410C?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Grafana-C2410C?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"/>
+  <img src="https://img.shields.io/badge/Prometheus-C2410C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"/>
+  <img src="https://img.shields.io/badge/Pandas-C2410C?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-C2410C?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+</p>
 
-**Data and infrastructure**
+<p>
+  <b>💻 Languages &amp; tools</b><br>
+  <img src="https://img.shields.io/badge/Python-1F2328?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-1F2328?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Java-1F2328?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-1F2328?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/C-1F2328?style=flat-square&logo=c&logoColor=white" alt="C"/>
+  <img src="https://img.shields.io/badge/Git-1F2328?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Linux-1F2328?style=flat-square&logo=linux&logoColor=white" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Jira-1F2328?style=flat-square&logo=jira&logoColor=white" alt="Jira"/>
+  <img src="https://img.shields.io/badge/VS_Code-1F2328?style=flat-square" alt="VS Code"/>
+</p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kafka,aws,docker,grafana,prometheus,linux,git,vscode&theme=dark"><img src="https://skillicons.dev/icons?i=kafka,aws,docker,grafana,prometheus,linux,git,vscode&theme=light" height="40" alt="Kafka, AWS, Docker, Grafana, Prometheus, Linux, Git, VS Code"></picture>
-
-<sub>Also Spark, Airflow, Jira</sub>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:075985,100:0F172A&height=120&section=footer" width="100%" alt=""/>
+</p>
