@@ -1,6 +1,7 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:38BDF8&height=220&section=header&text=Srinivasan%20Narasimhan&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Backend%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Srinivasan Narasimhan, AI/ML engineer and backend developer"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" width="100%" alt="Srinivasan Narasimhan, AI/ML engineer and backend developer">
+</picture>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Computer_Vision-0A66C2?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision"/>
@@ -159,8 +160,4 @@ Data platform that ingests, checks and indexes files, then answers questions abo
   <img src="https://img.shields.io/badge/Linux-1F2328?style=flat-square&logo=linux&logoColor=white" alt="Linux"/>
   <img src="https://img.shields.io/badge/Jira-1F2328?style=flat-square&logo=jira&logoColor=white" alt="Jira"/>
   <img src="https://img.shields.io/badge/VS_Code-1F2328?style=flat-square" alt="VS Code"/>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:075985,100:0F172A&height=120&section=footer" width="100%" alt=""/>
 </p>
