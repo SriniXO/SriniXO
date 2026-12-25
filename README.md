@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://srinixo.github.io/PortFolio-1/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio"/></a>
+  <a href="https://srinixo.github.io/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/srini1185v/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
   <a href="mailto:srini6133srini@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email"/></a>
   <a href="https://github.com/SriniXO?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories"/></a>
@@ -100,6 +100,16 @@ Data platform that ingests, checks and indexes files, then answers questions abo
 - **[All repositories →](https://github.com/SriniXO?tab=repositories)**
 
 </details>
+
+## 🤝 Open source
+
+<p>
+  <a href="https://github.com/Project-MONAI"><img src="https://github.com/Project-MONAI.png?size=48" width="24" align="center" alt=""/> <b>@Project-MONAI</b></a>
+</p>
+
+| Project | Contribution | Status |
+|---|---|---|
+| [MONAI](https://github.com/Project-MONAI/MONAI), medical imaging AI | [Fix `runtests.sh` when the Python path contains spaces (#9372)](https://github.com/Project-MONAI/MONAI/pull/9372), with a regression test | [![Pull request status](https://img.shields.io/github/pulls/detail/state/Project-MONAI/MONAI/9372?style=flat-square&label=PR)](https://github.com/Project-MONAI/MONAI/pull/9372) |
 
 ## 🛠️ Technical skills
 
